@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "steez",
+  "version": "1.0.0",
+  "name": "Steez Client",
+  "description": "Visual client: HUD modules + CS knife.",
+  "environment": "client",
+  "entrypoints": { "client": ["hu.steez.SteezClient"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
